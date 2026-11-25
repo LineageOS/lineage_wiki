@@ -38,17 +38,20 @@ This generation of Amlogic device includes a unique boot mode called "Burn Mode"
  ```
  {% include alerts/warning.html content="Please only proceed if the status returns are `unlocked: yes`, if for some reason at this point it does not, please re-run the above to confirm it ran successfully, if it looks to have succeeded but reports `unlocked: no`, your device likely is not bootloader unlockable and you cannot run LineageOS." %}
 
-## Flashing the dtb and dtbo partitions
+## Flashing the firmware partitions
 
  {% include alerts/warning.html content="This platform requires the dtb and dtbo partitions to be flashed for recovery to work properly, the process to do so is described below." %}
 
- 1. Download dtb.img and dtbo.img file from [here](https://download.lineageos.org/devices/{{ device.codename }}).
+ 1. Download bootloader.img, dtb.img, and dtbo.img file from [here](https://download.lineageos.org/devices/{{ device.codename }}).
  2. Reboot the device into bootloader mode:
      * {{ device.download_boot }}
  3. Flash the downloaded image files to your device by running:
  ```
- fastboot flash dtb dtb.img
- fastboot flash dtbo dtbo.img
+  fastboot flash bootloader bootloader.img
+  fastboot flash bootloader-boot0 bootloader.img
+  fastboot flash bootloader-boot1 bootloader.img
+  fastboot flash dtb dtb.img
+  fastboot flash dtbo dtbo.img
  ```
 4. Reboot to bootloader mode:
 ```
