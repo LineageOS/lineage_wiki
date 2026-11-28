@@ -19,7 +19,7 @@ image: ellis.png
 install_method: fastboot_unlocked
 is_ab_device: true
 kernel: {repo: android_kernel_motorola_mt6765, version: '4.19'}
-maintainers: [bengris32]
+maintainers: [bengris32, R0rt1z2]
 models: [XT2163-1, XT2163-2, XT2163-4, XT2163-6, XT2163-7, XT2163DL]
 name: moto g pure
 network: [2G GSM, 3G UMTS, 4G LTE]
