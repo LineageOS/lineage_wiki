@@ -14,7 +14,7 @@ codename: avicii
 cpu: Kryo 475
 cpu_cores: '8'
 cpu_freq: 2.4 GHz
-current_branch: 21
+current_branch: 24.0
 dimensions: {depth: 8.2, height: 158.3, width: 73.3}
 download_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
 firmware_update: firmware_update_oplus_sm7250
@@ -23,7 +23,7 @@ image: avicii.png
 install_method: fastboot_nexus
 is_ab_device: true
 kernel: {repo: android_kernel_oneplus_sm7250, version: '4.19'}
-maintainers: []
+maintainers: [Vivekachooz]
 models: [AC2001, AC2003]
 name: Nord
 network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
@@ -39,5 +39,5 @@ tree: android_device_oneplus_avicii
 type: phone
 vendor: OnePlus
 vendor_short: oneplus
-versions: [17.1, 20, 21]
+versions: [17.1, 20, 21, 24.0]
 wifi: 802.11 a/b/g/n/ac
