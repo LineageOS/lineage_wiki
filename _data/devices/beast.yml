@@ -15,7 +15,7 @@ download_boot: With the device unplugged, plug in the device while holding the <
 gpu: ARM Mali-450 MP3
 image: beast.png
 install_method: fastboot_nexus
-kernel: {repo: android_kernel_amlogic_linux-4.9-p, version: '4.9'}
+kernel: {repo: android_kernel_amlogic_linux-4.9, version: '4.9'}
 maintainers: [npjohnson]
 name: ADT-2
 network: None
