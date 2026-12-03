@@ -14,7 +14,7 @@ dimensions: {depth: 15, height: 69, width: 69}
 gpu: ARM Mali-G31 MP2
 image: deadpool.png
 install_method: fastboot_nexus
-kernel: {repo: android_kernel_amlogic_linux-4.9, version: '4.9'}
+kernel: {repo: android_kernel_amlogic_kernel-5.15, version: '5.15'}
 maintainers: [bgcngm, npjohnson, stricted]
 name: ADT-3
 network: None

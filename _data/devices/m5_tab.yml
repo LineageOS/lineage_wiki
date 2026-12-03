@@ -14,7 +14,7 @@ download_boot: With the device unplugged, plug in the device while holding the <
 gpu: ARM Mali-G31 MP2
 image: m5.png
 install_method: amlogic_update
-kernel: {repo: android_kernel_amlogic_linux-4.9, version: '4.9'}
+kernel: {repo: android_kernel_amlogic_kernel-5.15, version: '5.15'}
 maintainers: [bumerc, npjohnson]
 name: M5 (S905X3, eMMC Only) [Tablet]
 network: None

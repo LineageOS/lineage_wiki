@@ -12,7 +12,7 @@ dimensions: {depth: 5.15, height: 36.25, width: 65.33}
 gpu: ARM Mali-G52 MP4
 image: radxa02pro.png
 install_method: amlogic_update
-kernel: {repo: android_kernel_amlogic_linux-4.9, version: '4.9'}
+kernel: {repo: android_kernel_amlogic_kernel-5.15, version: '5.15'}
 maintainers: [npjohnson, Tuan Anh]
 name: Zero 2 Pro (A311D, eMMC Only) [Android TV]
 network: None
