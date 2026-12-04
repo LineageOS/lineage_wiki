@@ -58,9 +58,10 @@ These packages are only dependent on your OS version and architecture, which can
 {: .table }
 
 #### (Android TV only) GApps Variants
-Android TV MindTheGapps packages have two variants `full` and `minimal`:
+Android TV MindTheGapps packages have three variants `full`, `minimal` and `gtv`:
 
 * `full` includes the Google Android TV (note, not Google TV) launcher and recommendations applications.
 * `minimal` does not replace the included launcher or recommendations, by default LineageOS ATV builds utilize an Android 10 era non-GMS launcher.
+* `gtv` (LineageOS 24 and newer) provides the Google TV experience, replacing the included launcher and screensaver with the Google TV launcher and ambient screensaver, and adding Google TV's kids profile support.
 
-{% include alerts/note.html content="All shipping devices fit either of these packages, they only exist to provide users the option of opt-ing out of Google's launcher/recommendations." %}
+{% include alerts/note.html content="Most shipping devices fit any of these packages, they  exist to provide users the option of choosing between Google's Android TV launcher/recommendations, Google TV, or opt-ing out of Google's launcher entirely. If your device reports it lacks the space to install the `full` or `gtv` packages, please try the `minimal` version." %}
