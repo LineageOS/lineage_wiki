@@ -1,0 +1,36 @@
+architecture: {cpu: 'arm64', userspace: 'arm'}
+battery: None
+before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '14 (onn/jarvis/SNA:14/URO4.260304.092/16202347:user/release-keys)'}
+before_recovery_install: {instructions: 'boot_stack', partitions: [boot, dtbo]}
+bluetooth: {spec: '5.2'}
+cameras: []
+codename: SNA
+cpu: Cortex-A55
+cpu_cores: '4'
+cpu_freq: 2.0 GHz
+current_branch: 24.0
+dimensions: {depth: 108, height: 38, width: 114}
+download_boot: With the device plugged in, run "adb reboot fastboot" on your host machine.
+gpu: ARM Mali-G31 MP2
+image: SNA.png
+install_method: fastboot_custom
+kernel: {repo: android_kernel_amlogic_kernel-5.15, version: '5.15'}
+maintainers: [npjohnson]
+name: 4K Pro Streaming Device
+network: None
+peripherals: [HDMI, RJ45 Ethernet port, USB OTG]
+ram: 3 GB
+recovery_partition_name: vendor_boot
+recovery_reboot: fastboot_reboot
+release: 2024-05-01
+requires_fastbootd: true
+screen: None
+soc: Amlogic S905X4
+storage: 32 GB
+tree: android_device_onn_SNA
+type: Set top box
+unlock_bootloader_guide: https://github.com/openensemble/onn-4k-pro-unlock-root
+vendor: onn.
+vendor_short: onn
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac/ax
