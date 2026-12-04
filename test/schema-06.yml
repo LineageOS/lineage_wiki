@@ -1066,6 +1066,7 @@ properties:
       - NVIDIA
       - OPPO
       - OnePlus
+      - onn.
       - OSOM
       - Radxa
       - Razer
@@ -1120,6 +1121,7 @@ properties:
       - nubia
       - nvidia
       - oneplus
+      - onn
       - oppo
       - osom
       - radxa
