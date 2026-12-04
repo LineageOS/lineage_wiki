@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5adad79_e273a730",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-04T20:47:15Z",
+      "side": 1,
+      "message": "looks fine, re-add me when you\u0027re ready to ship.",
+      "revId": "8ce32fc16571786586b8d9bbacc2186c10b0c81d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
