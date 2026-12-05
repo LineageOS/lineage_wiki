@@ -15,7 +15,7 @@ image: RP6.png
 install_method: fastboot_unlocked
 is_ab_device: true
 kernel: {repo: android_kernel_ayn_qcs8550, version: '5.15'}
-maintainers: [AnierinBliss]
+maintainers: [AnierinBliss, Onelots]
 models: [RP6]
 name: '6'
 network: None
