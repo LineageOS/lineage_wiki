@@ -1,0 +1,41 @@
+architecture: arm64
+battery: {capacity: 6260, removable: false, tech: 'Si/C Li-Ion'}
+before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '16'}
+before_recovery_install: {instructions: 'boot_stack', partitions: [boot, dtbo, init_boot, vbmeta, vendor_boot]}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.4'}
+cameras:
+  - {flash: 'Dual LED (dual tone)', info: '50 MP (wide)'}
+  - {flash: 'Dual LED (dual tone)', info: '50 MP (telephoto)'}
+  - {flash: None, info: '16 MP'}
+codename: paganic
+cpu: Oryon
+cpu_cores: '8'
+cpu_freq: 2 x 4.32 GHz + 6 x 3.53 GHz
+current_branch: 24.0
+custom_unlock_cmd: 'fastboot flashing unlock'
+dimensions: {depth: 8.15, height: 150.81, width: 71.7}
+download_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+firmware_update: firmware_update_oplus_sm8750
+gpu: Qualcomm Adreno 830
+image: paganic.png
+install_method: fastboot_oplus
+is_ab_device: true
+kernel: {repo: android_kernel_oneplus_sm8750, version: '6.6'}
+maintainers: [AnRainStu]
+models: [PKX110]
+name: '13T'
+network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
+peripherals: [A-GPS, Accelerometer, Compass, Dual SIM, Dual-frequency GNSS, Fingerprint reader, BeiDou, Galileo, GLONASS, GPS, QZSS, Gyroscope, IR blaster, Light sensor, NFC, Pedometer, Proximity sensor, USB OTG]
+ram: 12/16 GB LPDDR5X
+recovery_partition_name: recovery
+recovery_reboot: fastboot_menu
+release: 2025-04
+screen: {refresh_rate: 120, resolution: '1216x2640', size: 6.32, technology: 'LTPO AMOLED'}
+soc: Qualcomm SM8750 Snapdragon 8 Elite
+storage: 256/512/1 TB UFS4.0
+tree: android_device_oneplus_paganic
+type: phone
+vendor: OnePlus
+vendor_short: oneplus
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac/ax/be
