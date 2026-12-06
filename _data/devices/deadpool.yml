@@ -20,7 +20,7 @@ name: ADT-3
 network: None
 peripherals: [HDMI]
 ram: 2 GB
-recovery_boot: With the device unplugged, plug in the device while holding the <kbd>Side Button</kbd> until the Recovery menu is displayed.
+recovery_boot: With the device unplugged, plug in the device while holding the <kbd>Pairing Button</kbd> until the Recovery menu is displayed.
 recovery_partition_name: recovery
 release: 2020-09-22
 screen: None
