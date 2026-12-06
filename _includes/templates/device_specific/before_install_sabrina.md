@@ -10,7 +10,7 @@ These instructions will only work on devices that have not yet been updated past
 
 You can check this in the Settings application under the "System", "About" tab, labeled "Security Patch Level".
 
-If your device was updated past this build, it is not vulnerable to the unlock exploit utilized below, and you cannot run LineageOS on that device.
+If your device was updated past this build, it is not vulnerable to the unlock exploit utilized below, and you should proceed to the next page to assess if an alternative option is viable.
 
 Downgrading to older builds is not a viable option.
 
