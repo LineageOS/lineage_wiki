@@ -2,16 +2,22 @@
 
 ## Firmware Requirements
 
-These instructions will only work on devices that have not yet been updated past the April 2024 Security Patch Level to the August 2024 OTA or later.
+{%- if device.codename == "dopinder" %}
 
-You can check this in the Settings application under the "System", "About" tab, labeled "Security Patch Level".
+These instructions will only work on devices that have not yet been updated past the April 2024 Security Patch Level to the August 2024 OTA or later. Downgrading to older builds is not possible.
 
-If your device was updated past this build, it is not able to be bootloader unlocked, and you cannot run LineageOS on that device.
+{% capture not_setup %}If you have not yet set up your device, **do not** set it up to check the version or to toggle OEM unlock, as the setup process forcibly updates the device. Instead, skip the next page, and go directly to [Forcibly unlocking the bootloader]({{ device | device_link: "install" | relative_url }}#forcibly-unlocking-the-bootloader).{% endcapture %}
+{% include alerts/warning.html content=not_setup %}
 
-Downgrading to older builds is not a viable option.
+Otherwise, check which applies to your device:
 
-If you have not yet setup your device, **do not** set it up to check the version, or to toggle the OEM Unlock just proceed with the installation instructions, as the setup process forcibly updates the device. Instead proceed past this page and the next and proceed directly to [Forcibly unlocking the bootloader](https://wiki.lineageos.org/devices/{{ device.codename }}/install/#forcibly-unlocking-the-bootloader) and proceed from there.
+* **Bootloader already unlocked** (`fastboot getvar unlocked` reports `unlocked: yes`): continue to the next page.
+* **April 2024 Security Patch Level or older**: continue to the next page. You can check this in the Settings application under "System", "About", labeled "Security Patch Level".
+* **August 2024 OTA or later**: your device cannot be bootloader unlocked, and you cannot run LineageOS on it.
+{%- else %}
 
-If your device is already past the setup screen, and on the April 2024 OTA or a build that preceeds it, you can proceed using the "Next Step" button below.
+Some firmware builds for this device do not allow the bootloader to be unlocked through official means.
 
-If your device is already unlocked, or a method is discovered to unlock the bootloader on Android 14 firmwares, if fastboot reports "unlocked" to `fastboot getvar lock`, then you can proceed with the install.
+* **Bootloader already unlocked** (`fastboot getvar unlocked` reports `unlocked: yes`): continue to the next page.
+* **Otherwise**: continue to the next page, and try to unlock the bootloader there. If that fails, skip ahead to [Forcibly unlocking the bootloader]({{ device | device_link: "install" | relative_url }}#forcibly-unlocking-the-bootloader).
+{%- endif %}
