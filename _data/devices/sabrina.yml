@@ -11,7 +11,7 @@ cpu_freq: 1.8 GHz
 current_branch: 24.0
 custom_unlock_cmd: 'fastboot flashing unlock'
 dimensions: {depth: 12.5, height: 61, width: 161}
-download_boot: With the device unplugged, plug the device into a host machine via a USB C to USB C cable, then roughly 1 second after the LED kicks on, hold the <kbd>Pairing Button</kbd> until you see the "Android TV" logo onscreen.
+download_boot: If you have not already unlocked your bootloader, with the device plugged in, run "adb reboot bootloader" on your host machine. If you have already unlocked your bootloader, with the device unplugged, plug the device into a host machine via a USB C to USB C cable, then roughly 1 second after the LED kicks on, hold the <kbd>Pairing Button</kbd> until you see the "Android TV" logo onscreen.
 gpu: ARM Mali-G31 MP2
 image: sabrina.png
 install_method: fastboot_nexus
