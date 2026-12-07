@@ -2,24 +2,27 @@
 
 {% include alerts/note.html content="The steps below only need to be run once per device." %}
 {% include alerts/warning.html content="Unlocking the bootloader will erase all data on your device!
-Before proceeding, ensure the data you would like to retain is backed up to your PC and/or your Google account, or equivalent. Please note that OEM backup solutions like Samsung and Motorola backup may not be accessible from LineageOS once installed." %}
+Before proceeding, ensure the data you would like to retain is backed up to your PC and/or your Google account, or equivalent." %}
 {% include alerts/warning.html content="These instructions are mandatory, and not following them, or not following them correctly may brick your device." %}
 
-### If your device is on firmware prior to February 2021
-These instructions will only work on devices that have not yet been updated past the February 2021 Security Patch Level.
+This device's bootloader cannot be unlocked through official means. Instead, it is unlocked using an exploit, and which exploit you need depends on the firmware your device is currently running.
 
-You can check this in the Settings application under the "System", "About" tab, labeled "Security Patch Level".
+Check your device's Security Patch Level in the Settings application under "System", "About", labeled "Security Patch Level", then follow **only one** of the next two pages:
 
-If your device was updated past this build, it is not vulnerable to the unlock exploit utilized below, and you should proceed to the next page to assess if an alternative option is viable.
+* **February 2021 or older**: follow the next page, "Unlock method 1".
+* **Newer than February 2021, up to and including August 2026**: skip the next page, and follow "Unlock method 2". This method requires updating to one of two specific supported builds, described on that page.
+* **Newer than August 2026**: your device cannot be unlocked, and you cannot run LineageOS on it.
 
-Downgrading to older builds is not a viable option.
+{% include alerts/note.html content="Downgrading to older firmware is not possible, so if your device is too new, it cannot be unlocked." %}
 
-If your device is on the February 2021 OTA, or a build that preceeds it, you can proceed.
+### Unlock method 1 (February 2021 or older)
+
+{% include alerts/note.html content="Only follow this page if your device's Security Patch Level is February 2021 or older. Otherwise, skip ahead to the next page." %}
 
 1. Unplug the device from your PC.
 2. Run `sudo apt install libusb-dev` and enter your sudo password.
 3. Run `git clone https://github.com/oddsolutions/sabrina-unlock && cd sabrina-unlock`.
-4. Hold the button located on the rear of the device's case, and plug the device into your PC via USB-C.
+4. Hold the <kbd>Pairing Button</kbd> located on the rear of the device's case, and plug the device into your PC via USB-C.
    The host should see a new USB device connection in dmesg like this one:
 ```
 [10504.840173] usb 1-4.3.1: new high-speed USB device number 16 using xhci_hcd
@@ -28,36 +31,48 @@ If your device is on the February 2021 OTA, or a build that preceeds it, you can
 [10504.979514] usb 1-4.3.1: Product: GX-CHIP
 [10504.979525] usb 1-4.3.1: Manufacturer: Amlogic
 ```
-5. Release the button once the device has been detected by host computer.
+5. Release the button once the device has been detected by the host computer.
 6. Run `./unlock.sh` and enter your sudo password when asked.
 7. Follow the instructions `unlock.sh` presents you with.
-8. Once fastbootd reports "Unlocked", you may proceed.
+8. Once fastbootd reports "Unlocked", your bootloader is unlocked. Skip the next page, and continue to "Verifying the bootloader is unlocked".
 
-### If your device on firmware equal to or prior to August 2026
+### Unlock method 2 (March 2021 through August 2026)
 
-These instructions will only work on devices that have not yet been updated past the August 2026 Security Patch Level.
+{% include alerts/note.html content="Only follow this page if your device's Security Patch Level is newer than February 2021, up to and including August 2026. If you already unlocked using method 1, skip this page." %}
 
-You can check this in the Settings application under the "System", "About" tab, labeled "Security Patch Level".
+This method only supports two specific firmware builds. Before continuing, your device must be running one of:
 
-If your device was updated past this build, it is not vulnerable to the unlock exploit utilized below, and you cannot run LineageOS on that device.
+* `UTTC.250917.004` (Security Patch Level: 2025-10-01)
+* `UTTA.260813.002` (Security Patch Level: 2026-08-01)
 
-Downgrading to older builds is not a viable option.
+If your device is already on one of these builds, skip the update steps below, and continue from "Once your device is on a supported build". Otherwise, manually update it to `UTTC.250917.004` via ADB sideload:
 
-If your device is on the August 2026  OTA, or a build that preceeds it, you can proceed.
+{% include alerts/warning.html content="Do not install updates offered in Settings to reach these builds, as they may update your device past `UTTA.260813.002` (August 2026). Newer firmware cannot be unlocked, and downgrading is not possible." %}
 
-1. Enable [USB debugging]({{ "adb_fastboot_guide.html#setting-up-adb" | relative_url }}) on your device.
-2. Unplug the device from your PC.
-3. Run `git clone https://github.com/oddsolutions/sabrina-unlock-v2 && cd sabrina-unlock-v2`.
-4. Hold the button located on the rear of the device's case, and plug the device into your PC via USB-C.
-   The host should see a new USB device connection in dmesg like this one:
+1. Download the `UTTC.250917.004` OTA package from [here](https://android.googleapis.com/packages/ota-api/package/0d0a14a015085ddff485765a28559bcd858d3018.zip).
+2. Enable [USB debugging]({{ "adb_fastboot_guide.html#setting-up-adb" | relative_url }}) on your device, and connect it to your PC via USB-C.
+3. Reboot the device into recovery mode by running:
 ```
-[171595.275034] usb 3-2.4.3: new high-speed USB device number 56 using xhci_hcd
-[171595.399257] usb 3-2.4.3: New USB device found, idVendor=18d1, idProduct=d001, bcdDevice= 2.23
-[171595.399265] usb 3-2.4.3: New USB device strings: Mfr=1, Product=2, SerialNumber=3
-[171595.399266] usb 3-2.4.3: Product: sabrina_prod_stable
-[171595.399267] usb 3-2.4.3: Manufacturer: droidlogic
-[171595.399268] usb 3-2.4.3: SerialNumber: 27131HFDD71S08
+adb -d reboot recovery
 ```
-6. Run `sudo ./unlock.sh` and enter your sudo password when asked.
-7. Follow the instructions `unlock.sh` presents you with.
-8. Once fastboot reports "Unlocked", you may proceed.
+4. Once the device boots into recovery, long-press the <kbd>Pairing Button</kbd> to show the recovery menu. Then press the <kbd>Pairing Button</kbd> to move through the options until "Apply update from ADB" is highlighted, and long-press it to select it.
+5. Once the device is waiting for the update, run:
+```
+adb -d sideload 0d0a14a015085ddff485765a28559bcd858d3018.zip
+```
+6. Once the sideload completes, select "Reboot system now" and let the device boot fully.
+7. Check the build number in the Settings application under "System", "About", and confirm it is `UTTC.250917.004`.
+
+Once your device is on a supported build, unlock it:
+
+1. Confirm your device is on `UTTC.250917.004` or `UTTA.260813.002`, as described above.
+2. Enable [USB debugging]({{ "adb_fastboot_guide.html#setting-up-adb" | relative_url }}) on your device, if it isn't already enabled.
+3. Connect the device to your PC via USB-C, and verify your PC finds it by running:
+```
+adb devices
+```
+   Your device should be listed as `device`. If it shows as `unauthorized`, accept the USB debugging prompt on the device's screen.
+4. Run `git clone https://github.com/oddsolutions/sabrina-unlock-v2 && cd sabrina-unlock-v2`.
+5. Run `sudo ./unlock.sh` and enter your sudo password when asked.
+6. Follow the instructions `unlock.sh` presents you with.
+7. Once fastboot reports "Unlocked", your bootloader is unlocked. Continue to the next page.
