@@ -19,7 +19,7 @@ maintainers: [AnierinBliss, balika011, onelots]
 models: [Odin2 Mini]
 name: 'Odin2 Mini'
 network: None
-peripherals: [3.5mm jack, Accelerometer, Dock, Gamepad, Gyroscope, Stereo speakers, USB OTG]
+peripherals: [3.5mm jack, Accelerometer, DP over USB-C, Dock, Fan, Gamepad, Gyroscope, Stereo speakers, USB OTG]
 ram: 8/12 GB LPDDR5
 recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>. Then use the menu to select *Recovery Mode*.
 recovery_partition_name: recovery
