@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49a43157_062631f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29242
+      },
+      "writtenOn": "2026-12-07T22:02:58Z",
+      "side": 1,
+      "message": "Votes reset. However, still waiting on o3p topics to be merged.",
+      "revId": "62b1475d2aee32403b56e8307cc31bbe3db45544",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
