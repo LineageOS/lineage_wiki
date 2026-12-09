@@ -27,7 +27,7 @@ recovery_reboot: fastboot_menu
 release: 2025-11
 screen: {refresh_rate: 120, resolution: '1920x1080', size: 6.0, technology: 'OLED'}
 sdcard: {size_max: '2 TB'}
-soc: Qualcomm Dragonwing™ CQ8725S (CQ8725S)
+soc: Qualcomm Dragonwing™ Q-8750 (CQ8725S)
 storage: 128/256/512/1024 GB UFS3.1/UFS4.0
 tree: android_device_ayn_odin3
 type: Handheld game console
