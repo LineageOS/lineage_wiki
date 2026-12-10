@@ -33,6 +33,24 @@
       "message": "actually, why can\u0027t this just be in variant1",
       "revId": "d780702ea4aed130f134698b446a0098b70fff3b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dec4376a_08267188",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38933
+      },
+      "writtenOn": "2026-12-10T12:54:32Z",
+      "side": 1,
+      "message": "can\u0027t go in variant1 because this model has no eSIM (variant1 has it). variant2 (x70 air) only comes with 12 GB RAM and 256/512 GB storage, while this one is 8/256 GB only. So I made it its own variant, with \"(India)\" added to the name to tell it apart from variant1.",
+      "parentUuid": "572d264d_ff15ce3b",
+      "revId": "d780702ea4aed130f134698b446a0098b70fff3b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
