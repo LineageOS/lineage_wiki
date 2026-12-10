@@ -12,7 +12,7 @@ codename: winglm
 cpu: Kryo 475
 cpu_cores: '8'
 cpu_freq: 2.4 GHz
-current_branch: 23.2
+current_branch: 24.0
 dimensions: {depth: 10.9, height: 169.5, width: 74.5}
 download_boot: With the device powered off, hold <kbd>Volume Down</kbd>, then connect a USB cable.
 gpu: Qualcomm Adreno 620
@@ -42,5 +42,5 @@ tree: android_device_lge_winglm
 type: phone
 vendor: LG
 vendor_short: lge
-versions: [23.2]
+versions: [23.2, 24.0]
 wifi: 802.11 a/b/g/n/ac
