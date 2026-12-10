@@ -16,6 +16,23 @@
       "message": "update hudson too.",
       "revId": "d780702ea4aed130f134698b446a0098b70fff3b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "572d264d_ff15ce3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-10T11:08:33Z",
+      "side": 1,
+      "message": "actually, why can\u0027t this just be in variant1",
+      "revId": "d780702ea4aed130f134698b446a0098b70fff3b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
