@@ -1,0 +1,44 @@
+architecture: arm64
+battery: {capacity: 3300, removable: false, tech: 'Li-Po'}
+before_install: {instructions: 'needs_specific_android_fw', lineage_version: 24.0}
+before_install_device_variants:
+  - {device: 'Mi 9 China', download_link: 'https://bn.d.miui.com/V12.5.6.0.RFACNXM/miui_CEPHEUS_V12.5.6.0.RFACNXM_5d1239a6d1_11.0.zip', firmware: 'V12.5.6.0.RFACNXM'}
+  - {device: 'Mi 9 EEA', download_link: 'https://bn.d.miui.com/V12.5.2.0.RFAEUXM/miui_CEPHEUSEEAGlobal_V12.5.2.0.RFAEUXM_54d7f7ae88_11.0.zip', firmware: 'V12.5.2.0.RFAEUXM'}
+  - {device: 'Mi 9 Global', download_link: 'https://bn.d.miui.com/V12.5.1.0.RFAMIXM/miui_CEPHEUSGlobal_V12.5.1.0.RFAMIXM_54d23f235e_11.0.zip', firmware: 'V12.5.1.0.RFAMIXM'}
+  - {device: 'Mi 9 Russia', download_link: 'https://bn.d.miui.com/V12.5.2.0.RFARUXM/miui_CEPHEUSRUGlobal_V12.5.2.0.RFARUXM_b65674aa3c_11.0.zip', firmware: 'V12.5.2.0.RFARUXM'}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.0'}
+cameras:
+  - {flash: 'Dual LED', info: '48 MP'}
+  - {flash: 'Dual LED', info: '16 MP (ultrawide)'}
+  - {flash: 'Dual LED', info: '12 MP (telephoto)'}
+  - {flash: None, info: '20 MP (front)'}
+codename: cepheus
+cpu: Kryo 485
+cpu_cores: '8'
+cpu_freq: 1 x 2.84 GHz + 3 x 2.42 GHz + 4 x 1.78 GHz
+current_branch: 24.0
+dimensions: {depth: 7.6, height: 157.5, width: 74.7}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>. Keep holding both buttons until the word "FASTBOOT" appears on the screen, then release.
+firmware_update: firmware_update_xiaomi_sm8150_km4
+gpu: Qualcomm Adreno 640
+image: cepheus.png
+install_method: fastboot_xiaomi
+kernel: {repo: android_kernel_xiaomi_sm8150, version: '4.14'}
+maintainers: [SebaUbuntu, surblazer]
+models: [M1902F1G, M1902F1A, M1902F1T, M1902F1C]
+name: Mi 9
+network: [2G GSM, 2G CDMA, 3G UMTS, 4G LTE]
+peripherals: [A-GPS, Accelerometer, Compass, Dual SIM, Dual-frequency GNSS, Fingerprint reader, BeiDou, Galileo, GLONASS, GPS, QZSS, Google Assist Button, Gyroscope, IR blaster, Light sensor, NFC, Proximity sensor, Qi wireless charging, USB OTG]
+ram: 6/8/12 GB
+recovery_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Power</kbd>. Keep holding both buttons until the "MI" logo appears on the screen, then release.
+recovery_partition_name: recovery
+release: 2019-02
+screen: {refresh_rate: 60, resolution: '1080x2340', size: 6.39, technology: 'Super AMOLED'}
+soc: Qualcomm SM8150 Snapdragon 855
+storage: 64/128/256 GB
+tree: android_device_xiaomi_cepheus
+type: phone
+vendor: Xiaomi
+vendor_short: xiaomi
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac
