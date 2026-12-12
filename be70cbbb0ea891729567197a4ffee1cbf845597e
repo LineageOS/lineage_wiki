@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79a857db_e64c5754",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3917
+      },
+      "writtenOn": "2026-12-12T10:58:19Z",
+      "side": 1,
+      "message": "Tested OK on nabu via miui_NABUGlobal_OS1.0.6.0.TKXMIXM_4af37553d5_13.0.zip",
+      "revId": "be70cbbb0ea891729567197a4ffee1cbf845597e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
