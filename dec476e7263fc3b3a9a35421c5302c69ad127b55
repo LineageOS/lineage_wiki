@@ -16,6 +16,23 @@
       "message": "lisa and venus are fine",
       "revId": "dec476e7263fc3b3a9a35421c5302c69ad127b55",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "341366e4_c1ee11cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-12T20:57:33Z",
+      "side": 1,
+      "message": "Renoir is ready",
+      "revId": "dec476e7263fc3b3a9a35421c5302c69ad127b55",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
