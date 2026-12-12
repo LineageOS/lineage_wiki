@@ -16,6 +16,24 @@
       "message": "Please remove me from cepheus, I don\u0027t own it\n\n@armdebug@protonmail.com you wanna step in?",
       "revId": "5c27a72a76240b0c6478dda8912acf380a83b612",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "866744e9_3aab56c6",
+        "filename": "_data/devices/cepheus.yml",
+        "patchSetId": 1
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 34612
+      },
+      "writtenOn": "2026-12-12T03:05:58Z",
+      "side": 1,
+      "message": "Yes, I can maintain it.",
+      "parentUuid": "f97c3fbf_09a94e0a",
+      "revId": "5c27a72a76240b0c6478dda8912acf380a83b612",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
