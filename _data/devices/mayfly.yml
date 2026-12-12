@@ -22,7 +22,7 @@ is_ab_device: true
 kernel: {repo: android_kernel_xiaomi_sm8450, version: '5.10'}
 maintainers: [Flower Sea]
 models: [2206123SC]
-name: 12S
+name: Mi 12S
 network: [2G GSM, 2G CDMA, 3G UMTS, 4G LTE, 5G NR]
 peripherals: [A-GPS, Accelerometer, Barometer, Compass, Dual SIM, Dual-frequency GNSS, Fingerprint reader, BeiDou, Galileo, GLONASS, GPS, NavIC, SBAS, QZSS, Gyroscope, IR blaster, Light sensor, NFC, Qi wireless charging, Qi reverse wireless charging, Stereo speakers, Ultrasound proximity sensor, USB OTG]
 ram: 8/12 GB LPDDR5
