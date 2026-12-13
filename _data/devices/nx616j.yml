@@ -21,7 +21,6 @@ models: [NX616J]
 name: 'X'
 network: [2G GSM, 2G CDMA, 3G UMTS, 4G LTE]
 peripherals: [Accelerometer, Compass, Dual SIM, Fingerprint reader, GPS, Gyroscope, Hall effect sensor, Light sensor, Proximity sensor, USB OTG]
-quirks: [changing_screen_resolution]
 ram: 6/8 GB
 recovery_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Power</kbd>.
 recovery_partition_name: recovery
