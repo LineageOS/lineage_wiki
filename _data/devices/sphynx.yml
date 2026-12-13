@@ -15,7 +15,7 @@ gpu: NVIDIA Maxwell 256-core
 image: dragon.png
 install_method: fastboot_nexus
 kernel: {repo: android_kernel_nvidia_kernel, version: '4.9'}
-maintainers: [npjohnson, electmon, webgeek1234]
+maintainers: [npjohnson, electimon, webgeek1234]
 models: [dragon]
 name: Pixel C (Linux 4.9)
 network: None
