@@ -51,6 +51,24 @@
       "message": "Should we split repos vs maintainers expectations? Regardless, the snippet should also be mentioned here, at this line",
       "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8de2a2a3_68138588",
+        "filename": "pages/submitting_device.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-14T18:00:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f931ba7_0896d7fb",
+      "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
