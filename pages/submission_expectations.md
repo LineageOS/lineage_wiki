@@ -1,0 +1,125 @@
+---
+title: Device submission expectations
+permalink: submission_expectations.html
+---
+These are the standing expectations for every device submitted to <devrel@lineageos.org>. They add
+to the [Device Support Requirements](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md),
+which every submission must also meet. Read both in full before you submit.
+
+If Developer Relations sent you here, their email lists the specific items your submission failed,
+by section number. Fix all of them before you reply.
+
+{% include alerts/important.html content="We do not review in depth any submission that fails to meet these expectations." %}
+
+## 1. Communication and LLM use
+
+1. Write your own replies. Do not answer us with an LLM. We receive many fully LLM-generated
+   submissions every day, and we ignore emails that are clearly LLM-written.
+2. Do not submit trees that are entirely LLM-generated. If you do not understand your tree, do not
+   submit it. You must be able to explain and justify any line in it during review.
+3. Do not paste our feedback into an LLM and send back whatever it produces. Understand what we
+   asked for, then fix it.
+4. Any LLM use must follow our [AI policy](https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md),
+   including the `Assisted-by:` commit trailer.
+
+## 2. Ownership and existing support
+
+1. The trees must be your own work. You cannot add a few commits on top of someone else's tree and
+   submit it, and you cannot submit a kernel you found somewhere. Shared work is fine, as most trees
+   are, but you must understand all of it.
+2. Do not duplicate or replace existing support. If the organization already has a common tree for
+   your platform (for example `motorola_sm8550`), your device tree must inherit from it. Do not
+   submit a standalone tree, and do not submit a rewrite of the common tree. Add what your device
+   needs to the existing common tree, in linear commits on top of its history.
+3. The fastest route to acceptance: start from an existing quality tree in the LineageOS
+   organization for a similar platform. Rebrand it, then add and tailor your device's needs in
+   small, modular commits.
+4. Your device must use a codename that has never received official builds. `lineage.dependencies`
+   may only reference repositories in the LineageOS organization.
+
+## 3. Git history and authorship
+
+These apply to every repository you submit.
+
+1. Your history must show that you can do the work. We reject single-commit trees, and even 20
+   commits is probably too few.
+2. Your history must be clean. That means:
+   * no revert, re-revert or revert-revert chains: squash each fixup into the commit it fixes
+   * no merges from other branches or repositories
+   * no history from other ROMs
+   * nothing the charter forbids, anywhere in history: SELinux permissive, proprietary blobs
+     committed to the device tree, prebuilt kernels on non-GKI devices, etc.
+3. Every commit you did not write must keep its original author. Before committing, search
+   [Gerrit](https://review.lineageos.org) for the same or a similar change. If one exists, reuse its
+   author, date, Change-Id and commit message exactly, e.g.
+   `git commit --author="Name <email>" --date="<original date>"`. We reject submissions that strip
+   or rewrite someone else's authorship.
+4. Commit messages must be short and meaningful, in the `<component>: <summary>` style used across
+   the organization.
+
+## 4. Licensing and copyright
+
+1. New files and net-new commits must use SPDX headers with no year. Credit The LineageOS Project
+   and any other relevant parties (e.g. The Android Open Source Project, your OEM), per the charter's
+   [Copyrights](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#copyrights)
+   section. See this
+   [example](https://github.com/LineageOS/android_device_ayn_odin2thor/blob/cc40a46f269f753fe926cce660b8ec8697e8746d/device.mk#L1-L4):
+
+   ```
+   #
+   # SPDX-FileCopyrightText: The Android Open Source Project
+   # SPDX-FileCopyrightText: The LineageOS Project
+   # SPDX-License-Identifier: Apache-2.0
+   #
+   ```
+
+2. Never remove existing copyright holders from a file. You may only add copyright holders.
+3. Kernel contributions must be GPLv2. Android contributions should be Apache 2.0.
+
+## 5. Device tree
+
+1. Keep the tree sorted. Alphabetize where possible (makefile variables, `PRODUCT_PACKAGES`,
+   manifest and SELinux entries). Put files in sensible folders.
+2. Do not commit proprietary blobs to the device tree. Blobs belong in the vendor tree.
+3. SELinux must be Enforcing, and builds must be userdebug.
+
+## 6. Vendor
+
+1. The vendor tree MUST be generated entirely by your device's Python-based `extract-files.py`,
+   built on `extract_utils` from `tools/extract-utils`. Shell-based extraction scripts and
+   hand-made or hand-edited vendor trees are not accepted.
+2. Running that script against an existing install MUST reproduce an exact copy of your vendor
+   tree. Any blob fixups or patching belong in `extract-files.py`, not in manual commits to vendor.
+3. Group `proprietary-files.txt` under section headers, sorted within each section
+   (`tools/extract-utils/sort-blobs-list.py` does this for you).
+4. In `proprietary-files.txt`, note the source of the default blobs. Pin any blob taken from a
+   different source, with a comment naming that source.
+5. Do not ship legally problematic libraries.
+   [This list](https://github.com/TheMuppets/repo_scan/blob/9003997d789b13dcb3da713067582731772355cd/main.py#L26)
+   names libraries you cannot ship. Gerrit has shims for some of them, so search there and use a
+   shim where one exists. Never ship Megvii or SenseTime blobs.
+6. Non-PIE blobs are not allowed.
+
+## 7. Kernel
+
+1. No "rice". That means no speculative backports, performance tweaks, unproven or untested
+   patches, custom governors or I/O schedulers, non-stock clocks or voltages, sound control,
+   wakelock blockers, etc. Your kernel must comply with the charter's
+   [kernel section](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#kernel).
+2. If a common SoC kernel exists, base your kernel on it, for example `android_kernel_qcom_sm8550`,
+   `android_kernel_qcom_sm8550-devicetrees` and `android_kernel_qcom_sm8550-modules`, then add only
+   your device's needs on top. If a patch of yours would help the whole platform, submit it to the
+   common kernel on Gerrit. Once merged, every device on that platform benefits.
+3. A standalone kernel needs a good reason, or no common kernel for your platform. In that case:
+   * base it on the closest ACK (Android Common Kernel) tag
+   * import your OEM's source drop on top in clean commits, split by subsystem or driver, never as
+     one giant tarball commit
+   * if your OEM publishes full git history (e.g. Motorola), you may instead merge their upstream
+     tags on top of the common kernel
+4. Non-GKI devices must build their kernel from source, and prebuilt kernels are not accepted. GKI
+   devices must build every feasible module from source.
+
+## Resubmitting
+
+Once you have fixed everything, reply to the original email thread in your own words. Include links
+to the updated repositories and a short summary of what you changed. Do not start a new thread.
