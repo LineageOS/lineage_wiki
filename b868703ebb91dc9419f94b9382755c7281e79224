@@ -33,6 +33,24 @@
       "message": "Reason?",
       "revId": "b868703ebb91dc9419f94b9382755c7281e79224",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce6062a5_92dc4bbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26313
+      },
+      "writtenOn": "2026-12-14T15:25:41Z",
+      "side": 1,
+      "message": "Fixed bug with switching display resolution https://review.lineageos.org/c/LineageOS/android_hardware_qcom_display/+/519157",
+      "parentUuid": "c3863b38_9de63b2a",
+      "revId": "b868703ebb91dc9419f94b9382755c7281e79224",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
