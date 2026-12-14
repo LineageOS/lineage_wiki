@@ -16,6 +16,23 @@
       "message": "Waiting to merge fixes",
       "revId": "b868703ebb91dc9419f94b9382755c7281e79224",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3863b38_9de63b2a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-14T15:15:24Z",
+      "side": 1,
+      "message": "Reason?",
+      "revId": "b868703ebb91dc9419f94b9382755c7281e79224",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
