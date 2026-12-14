@@ -69,6 +69,24 @@
       "parentUuid": "2f931ba7_0896d7fb",
       "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c4e3de1_4c5e6777",
+        "filename": "pages/submitting_device.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-14T18:05:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f931ba7_0896d7fb",
+      "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
