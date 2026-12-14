@@ -14,6 +14,8 @@ ask that you meet some important prerequisites and then get in touch with our de
 
 {% include alerts/note.html content="We are willing to make exceptions to _some_ of these rules, however, any exceptions will be per device, and issues must be detailed in full. See charter's entry on [Attaining exceptions](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#attaining-exceptions) for more details." %}
 
+**Your trees MUST meet our [device submission expectations]({{ "submission_expectations.html" | relative_url }})** - covering LLM usage, git history, authorship, licensing, and kernel sources.
+
 ### Maintainer
 
 Make sure **you** meet the following requirements:
