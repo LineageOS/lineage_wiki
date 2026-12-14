@@ -16,6 +16,24 @@
       "message": "Speaking of this, shouldn\u0027t nvidia trees get migrated to the python extract scripts?",
       "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf101ac4_de56944d",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-14T17:47:06Z",
+      "side": 1,
+      "message": "NVIDIA doesn\u0027t ship anything beyond 22.2",
+      "parentUuid": "701e6faa_c5a07660",
+      "revId": "f48141edbdb043e4187e24a8a615325a970fc78b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
