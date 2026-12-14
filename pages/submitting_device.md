@@ -14,12 +14,15 @@ ask that you meet some important prerequisites and then get in touch with our de
 
 {% include alerts/note.html content="We are willing to make exceptions to _some_ of these rules, however, any exceptions will be per device, and issues must be detailed in full. See charter's entry on [Attaining exceptions](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md#attaining-exceptions) for more details." %}
 
+**Your trees MUST meet our [repository expectations]({{ "submission_expectations.html#repository-expectations" | relative_url }})** - covering existing support, git history, authorship, licensing, device, vendor, and kernel trees.
+
 ### Maintainer
 
 Make sure **you** meet the following requirements:
 
 * **Continued support** - Ask yourself: *"Do I want to provide continuous support?"* - LineageOS is *not* a "submit it and forget it" home.
 You need to be willing to continue maintaining the device by fixing bugs, applying security updates and eventually improving performance.
+* **Maintainer expectations** - You MUST meet our [maintainer expectations]({{ "submission_expectations.html#maintainer-expectations" | relative_url }}), covering communication, LLM usage, and owning and understanding your trees.
 
 ## Submitting your device
 
