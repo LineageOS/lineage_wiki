@@ -52,6 +52,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5acd57de_fc890a82",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7be73de3_4f131b68",
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b6eefb8f_aa37200a",
@@ -65,6 +83,30 @@
       "writtenOn": "2026-12-15T16:04:03Z",
       "side": 1,
       "message": "```suggestion\n{% include alerts/important.html content\u003d\"We do not perform an in-depth review for any submission that fails to meet these requirements.\" %}\n```",
+      "range": {
+        "startLine": 12,
+        "startChar": 42,
+        "endLine": 12,
+        "endChar": 121
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfccf44c_c08151f0",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b6eefb8f_aa37200a",
       "range": {
         "startLine": 12,
         "startChar": 42,
@@ -98,6 +140,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ce8dd2d2_7221607f",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "No, others don\u0027t",
+      "parentUuid": "9aff4459_1ccfa9ff",
+      "range": {
+        "startLine": 14,
+        "startChar": 3,
+        "endLine": 14,
+        "endChar": 26
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "29fd103b_1ad8b563",
@@ -111,6 +177,30 @@
       "writtenOn": "2026-12-15T16:04:03Z",
       "side": 1,
       "message": "This is kind of confusing, because it shifts from talking about that the trees may not be heavily derived, and then seems to say that it is OK if it is heavily derived if you understand it.",
+      "range": {
+        "startLine": 27,
+        "startChar": 3,
+        "endLine": 29,
+        "endChar": 42
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9264d8f9_5f03a500",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "29fd103b_1ad8b563",
       "range": {
         "startLine": 27,
         "startChar": 3,
@@ -144,6 +234,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7ae0be0_6e3512b7",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0593019b_c9f8953b",
+      "range": {
+        "startLine": 30,
+        "startChar": 70,
+        "endLine": 30,
+        "endChar": 87
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2006daeb_ef1b3aeb",
@@ -157,6 +271,30 @@
       "writtenOn": "2026-12-15T16:04:03Z",
       "side": 1,
       "message": "```suggestion\n   vendor trees, both should submit together and be listed as maintainers in the email.\n```",
+      "range": {
+        "startLine": 32,
+        "startChar": 17,
+        "endLine": 32,
+        "endChar": 81
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24254723_eb0454ab",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2006daeb_ef1b3aeb",
       "range": {
         "startLine": 32,
         "startChar": 17,
@@ -190,6 +328,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aef36f1d_db792edf",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "no, we refer to the aforementioned one, so the is correct.",
+      "parentUuid": "bc5391b8_dbca378a",
+      "range": {
+        "startLine": 46,
+        "startChar": 34,
+        "endLine": 46,
+        "endChar": 38
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec9286b2_60b0cfa0",
@@ -203,6 +365,30 @@
       "writtenOn": "2026-12-15T10:45:22Z",
       "side": 1,
       "message": "I think this should be relaxed for one scenario: device specific changes on top the pick\n\nI usually add $my_nick: Changed x and y before Change-id, but maybe [$device]: stuff also works\n\nOtherwise it\u0027ll be hard to track down the \"original\" change, vs the same with extra bits",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 45
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6d5665f_45b1205b",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ec9286b2_60b0cfa0",
       "range": {
         "startLine": 75,
         "startChar": 31,
@@ -236,6 +422,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a088afc_ce5b11bf",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cd1ea438_20218414",
+      "range": {
+        "startLine": 78,
+        "startChar": 49,
+        "endLine": 78,
+        "endChar": 55
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ebe1e5c_ca06288f",
@@ -249,6 +459,30 @@
       "writtenOn": "2026-12-15T16:04:03Z",
       "side": 1,
       "message": "May want to add something similar regarding comments.",
+      "range": {
+        "startLine": 80,
+        "startChar": 2,
+        "endLine": 81,
+        "endChar": 65
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c9454fa_bc106c5f",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ebe1e5c_ca06288f",
       "range": {
         "startLine": 80,
         "startChar": 2,
@@ -282,6 +516,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "925ade2d_5d276153",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2f64eeef_46c09fd1",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 59
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0b57ab36_f977abf7",
@@ -295,6 +553,30 @@
       "writtenOn": "2026-12-15T10:45:22Z",
       "side": 1,
       "message": "True, probably not needed as android rejects them nowadays",
+      "range": {
+        "startLine": 156,
+        "startChar": 0,
+        "endLine": 156,
+        "endChar": 67
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3180fa6e_71c08c89",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-15T16:17:05Z",
+      "side": 1,
+      "message": "had to turn one down that had custom namespace for it a few months ago - so still relevant sadly.",
+      "parentUuid": "0b57ab36_f977abf7",
       "range": {
         "startLine": 156,
         "startChar": 0,
