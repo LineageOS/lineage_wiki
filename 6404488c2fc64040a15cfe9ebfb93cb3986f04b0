@@ -33,6 +33,75 @@
       "message": "Lookin\u0027 good!",
       "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0593019b_c9f8953b",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 11883
+      },
+      "writtenOn": "2026-12-15T10:45:22Z",
+      "side": 1,
+      "message": "usually MUST \u003d SHOULD",
+      "range": {
+        "startLine": 30,
+        "startChar": 70,
+        "endLine": 30,
+        "endChar": 87
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec9286b2_60b0cfa0",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 11883
+      },
+      "writtenOn": "2026-12-15T10:45:22Z",
+      "side": 1,
+      "message": "I think this should be relaxed for one scenario: device specific changes on top the pick\n\nI usually add $my_nick: Changed x and y before Change-id, but maybe [$device]: stuff also works\n\nOtherwise it\u0027ll be hard to track down the \"original\" change, vs the same with extra bits",
+      "range": {
+        "startLine": 75,
+        "startChar": 31,
+        "endLine": 75,
+        "endChar": 45
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b57ab36_f977abf7",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 156,
+      "author": {
+        "id": 11883
+      },
+      "writtenOn": "2026-12-15T10:45:22Z",
+      "side": 1,
+      "message": "True, probably not needed as android rejects them nowadays",
+      "range": {
+        "startLine": 156,
+        "startChar": 0,
+        "endLine": 156,
+        "endChar": 67
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
