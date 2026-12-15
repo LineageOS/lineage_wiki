@@ -35,6 +35,92 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7be73de3_4f131b68",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "The one other thing is that the capitalization of MUST/SHOULD is not consistent throughout. Whatever is decided, it should be standardized.",
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6eefb8f_aa37200a",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "```suggestion\n{% include alerts/important.html content\u003d\"We do not perform an in-depth review for any submission that fails to meet these requirements.\" %}\n```",
+      "range": {
+        "startLine": 12,
+        "startChar": 42,
+        "endLine": 12,
+        "endChar": 121
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aff4459_1ccfa9ff",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "Do we want to use title case? If so `Maintainer Expectations`.",
+      "range": {
+        "startLine": 14,
+        "startChar": 3,
+        "endLine": 14,
+        "endChar": 26
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29fd103b_1ad8b563",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "This is kind of confusing, because it shifts from talking about that the trees may not be heavily derived, and then seems to say that it is OK if it is heavily derived if you understand it.",
+      "range": {
+        "startLine": 27,
+        "startChar": 3,
+        "endLine": 29,
+        "endChar": 42
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0593019b_c9f8953b",
@@ -60,6 +146,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2006daeb_ef1b3aeb",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "```suggestion\n   vendor trees, both should submit together and be listed as maintainers in the email.\n```",
+      "range": {
+        "startLine": 32,
+        "startChar": 17,
+        "endLine": 32,
+        "endChar": 81
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc5391b8_dbca378a",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 46,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "a common tree",
+      "range": {
+        "startLine": 46,
+        "startChar": 34,
+        "endLine": 46,
+        "endChar": 38
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ec9286b2_60b0cfa0",
         "filename": "pages/submission_expectations.md",
         "patchSetId": 10
@@ -76,6 +208,75 @@
         "startChar": 31,
         "endLine": 75,
         "endChar": 45
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd1ea438_20218414",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "```suggestion\n4. Commit messages must be short and meaningful, and in the style of `\u003ccomponent\u003e: \u003csummary\u003e` which is used across\n```",
+      "range": {
+        "startLine": 78,
+        "startChar": 49,
+        "endLine": 78,
+        "endChar": 55
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ebe1e5c_ca06288f",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "May want to add something similar regarding comments.",
+      "range": {
+        "startLine": 80,
+        "startChar": 2,
+        "endLine": 81,
+        "endChar": 65
+      },
+      "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f64eeef_46c09fd1",
+        "filename": "pages/submission_expectations.md",
+        "patchSetId": 10
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 35350
+      },
+      "writtenOn": "2026-12-15T16:04:03Z",
+      "side": 1,
+      "message": "Should \"Enforcing\" and \"userdebug\" be in code blocks?",
+      "range": {
+        "startLine": 109,
+        "startChar": 0,
+        "endLine": 109,
+        "endChar": 59
       },
       "revId": "6404488c2fc64040a15cfe9ebfb93cb3986f04b0",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
