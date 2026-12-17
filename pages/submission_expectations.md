@@ -17,7 +17,7 @@ These apply to you, the person submitting and maintaining the device.
 
 All submissions must comply with the LineageOS [device support requirements](https://github.com/LineageOS/charter) in our project Charter.
 
-Prospective maintainers must attest to having completed a full pass on device(s) of all Charter required featrures.
+Prospective maintainers must attest to having completed a full pass on their device(s) of all Charter-required features.
 
 ### 1. Communication
 
@@ -32,7 +32,7 @@ Prospective maintainers must attest to having completed a full pass on device(s)
    and demonstrate a thorough understanding of their implementation. Building upon existing trees and kernels or collaborating
    with other developers is acceptable, but submitting someone else's work with only minor modifications is not acceptable.
    You must be capable of independently maintaining all submitted trees.
-3. If someone else created the majority of a tree you are submitting, MUST be involved in the submission.
+3. If someone else created the majority of a tree you are submitting, they MUST be involved in the submission.
    For example, if one person wrote the kernel and another wrote the device and vendor trees, both people
    should submit together and be listed as maintainers in the email.
 5. Do not submit trees that are entirely LLM-generated. If you do not understand your tree, do not
@@ -42,7 +42,7 @@ Prospective maintainers must attest to having completed a full pass on device(s)
 
 ## Repository expectations
 
-These apply to every repository you submit: device, common, vendor and kernel trees.
+These apply to every repository you submit: device, common, vendor, and kernel trees.
 
 ### 3. Existing support
 
@@ -86,7 +86,7 @@ These apply to every repository you submit: device, common, vendor and kernel tr
    [$yourUsername: Make $change, and do $thing.]
    ```
 5. Commit messages must be short and meaningful, and in the style of `<component>: <summary>` which is used across
-   the organization. This issue is especially prevalent on LLM-based submissions. LLM's tend to be long-winded, and
+   the organization. This issue is especially prevalent on LLM-based submissions. LLMs tend to be long-winded, and
    include useless test-cases or notes.
 6. Do not submit changes with copious extraneous comments. Only comment code if the logic is non-obvious
    upon reading.
