@@ -22,7 +22,7 @@ image: dodge.png
 install_method: fastboot_nexus
 is_ab_device: true
 kernel: {repo: android_kernel_oneplus_sm8750, version: '6.6'}
-maintainers: [bgcngm, chandu078, dianlujitao, ItsVixano]
+maintainers: [bgcngm, chandudyavanapelli, dianlujitao, ItsVixano]
 models: [CPH2649, CPH2653, CPH2655, PJZ110]
 name: '13'
 network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]

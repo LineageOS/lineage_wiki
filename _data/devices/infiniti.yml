@@ -22,7 +22,7 @@ image: infiniti.png
 install_method: fastboot_oplus
 is_ab_device: true
 kernel: {version: '6.12'}
-maintainers: [chandu078]
+maintainers: [chandudyavanapelli]
 models: [CPH2745, CPH2747, CPH2749, PLK110]
 name: '15'
 network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]

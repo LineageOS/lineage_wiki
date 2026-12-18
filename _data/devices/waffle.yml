@@ -22,7 +22,7 @@ image: waffle.png
 install_method: fastboot_nexus
 is_ab_device: true
 kernel: {repo: android_kernel_oneplus_sm8650, version: '6.1'}
-maintainers: [chandu078]
+maintainers: [chandudyavanapelli]
 models: [CPH2573, CPH2581, CPH2583, PJD110]
 name: '12'
 network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
