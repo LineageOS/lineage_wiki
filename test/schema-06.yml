@@ -870,6 +870,7 @@ properties:
       - fastboot_oneplus_tmo
       - fastboot_oplus
       - fastboot_oppo
+      - fastboot_oppo_china
       - fastboot_sony
       - fastboot_realme
       - fastboot_realme_china
