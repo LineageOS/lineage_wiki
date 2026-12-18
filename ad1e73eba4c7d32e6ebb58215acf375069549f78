@@ -16,6 +16,24 @@
       "message": "Add a reason to commit msg",
       "revId": "ad1e73eba4c7d32e6ebb58215acf375069549f78",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8912c90_562d17bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-18T22:06:56Z",
+      "side": 1,
+      "message": "Thanks...",
+      "parentUuid": "d4710b46_4a9276ef",
+      "revId": "ad1e73eba4c7d32e6ebb58215acf375069549f78",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
