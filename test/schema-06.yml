@@ -542,6 +542,7 @@ definitions:
     items:
       enum:
         - 3.5mm jack
+        - 3D Face Recognition
         - A-GPS
         - Accelerometer
         - Audio Coprocessor
@@ -870,6 +871,7 @@ properties:
       - fastboot_oneplus_tmo
       - fastboot_oplus
       - fastboot_oppo
+      - fastboot_oppo_china
       - fastboot_sony
       - fastboot_realme
       - fastboot_realme_china
