@@ -1,0 +1,40 @@
+architecture: arm64
+battery: {capacity: 3730, removable: false, tech: 'Li-Ion'}
+before_install: {instructions: 'needs_specific_android_fw', lineage_version: 22.2, ships_fw: false}
+before_install_device_variants:
+  - {device: 'PAFM00', download_link: 'https://gauss-componentotacostmanual-cn.allawnfs.com/remove-7736daba8708d75f82ad738188a6644c/component-ota/21/12/15/8ab277d34a17438f82eb25e9f342267d.zip', firmware: 'PAFM00_11.H.15_4150_202112132055'}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.0'}
+cameras:
+  - {flash: 'LED', info: '16 MP (wide)'}
+  - {flash: 'None', info: '20 MP (depth)'}
+  - {flash: 'None', info: '20 MP (front)'}
+codename: findx
+cpu: Kryo 385
+cpu_cores: '8'
+cpu_freq: 4 x 2.8 GHz + 4 x 1.8 GHz
+current_branch: 22.2
+custom_unlock_cmd: 'fastboot flashing unlock'
+dimensions: {depth: 9.6, height: 156.7, width: 74.2}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+firmware_update: firmware_update_oppo_findx
+gpu: Qualcomm Adreno 630
+image: findx.png
+install_method: fastboot_oppo_china
+kernel: {repo: android_kernel_oppo_sdm845, version: '4.9'}
+maintainers: [rtx4d, WenHao2130]
+models: [PAFM00]
+name: Find X
+network: [2G GSM, 2G CDMA, 3G UMTS, 4G LTE]
+peripherals: [Accelerometer, Compass, GPS, Dot Projector, Face Recognition, Gyroscope, Hall effect sensor, IR camera, Light sensor, Proximity sensor, USB OTG]
+ram: 8 GB LPDDR4X
+recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>. After entering FASTBOOT mode, press <kbd>Volume Up</kbd> and <kbd>Volume Down</kbd> to select `Recovery mode`, then press the <kbd>Power</kbd>.
+release: 2018-06-29
+screen: {refresh_rate: 60, resolution: '2340x1080', size: 6.42, technology: 'AMOLED'}
+soc: Qualcomm SDM845 Snapdragon 845
+storage: 128/256 GB
+tree: android_device_oppo_findx
+type: phone
+vendor: OPPO
+vendor_short: oppo
+versions: [22.2]
+wifi: 802.11 a/b/g/n/ac
