@@ -26,7 +26,6 @@ models: [L-51A, LM-V600EA, LM-V600VM, LM-V600TM, LM-V600N]
 name: V60 ThinQ
 network: [2G GSM, 3G UMTS, 3G CDMA2000, 4G LTE, 5G NR]
 peripherals: [3.5mm jack, Accelerometer, Barometer, Compass, DP over USB-C, Dual SIM, FM radio, Fingerprint reader, GPS, Gyroscope, Light sensor, NFC, Proximity sensor, Qi wireless charging, USB OTG]
-quirks: [ims]
 ram: 8 GB
 recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd> until the LG logo appears, then release <kbd>Power</kbd> for a second and hold it again until the recovery comes up.
 recovery_partition: /dev/block/bootdevice/by-name/recovery
