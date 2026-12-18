@@ -89,6 +89,7 @@ com.android.hardware.drm.clearkey
 com.android.hardware.dumpstate
 com.android.hardware.gatekeeper.nonsecure
 com.android.hardware.neuralnetworks
+com.android.hardware.nfc
 com.android.hardware.power
 com.android.hardware.rebootescrow
 com.android.hardware.thermal
@@ -134,6 +135,7 @@ com.android.webapp
 com.android.wifi
 com.android.wifi.dialog
 com.android.wifi.resources
+com.google.emulated.camera.provider.hal
 com.google.pixel.camera.hal
 com.google.pixel.vibrator.hal
 com.qorvo.uwb
