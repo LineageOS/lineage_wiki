@@ -1063,6 +1063,7 @@ properties:
       - LG
       - LeEco
       - Lenovo
+      - Meizu
       - Motorola
       - Nextbit
       - Nintendo
@@ -1117,6 +1118,7 @@ properties:
       - leeco
       - lenovo
       - lge
+      - meizu
       - moto
       - motorola
       - nextbit
