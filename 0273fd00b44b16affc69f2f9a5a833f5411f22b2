@@ -16,6 +16,23 @@
       "message": "Hello. I followed the install instructions here: https://wiki.lineageos.org/devices/borneo/install/\nI ran into a dead end trying to unlock the bootloader via Motorola\u0027s website. My aim is to prevent other XT2117-3 owners from wasting their time as well.",
       "revId": "0273fd00b44b16affc69f2f9a5a833f5411f22b2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9a4794e_0e260008",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33912
+      },
+      "writtenOn": "2026-12-19T16:57:57Z",
+      "side": 1,
+      "message": "Looks good to me",
+      "revId": "0273fd00b44b16affc69f2f9a5a833f5411f22b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
