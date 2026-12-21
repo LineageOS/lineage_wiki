@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0232808e_b57f59f0",
+        "filename": "pages/submitting_device.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-21T21:45:39Z",
+      "side": 1,
+      "message": "```suggestion\nFile a ticket on the [devrel-ext](https://github.com/LineageOS/devrel-ext) repository, you can use the \"Review submission and fork\" template.\n```",
+      "range": {
+        "startLine": 29,
+        "startChar": 115,
+        "endLine": 29,
+        "endChar": 116
+      },
+      "revId": "ce747d997cc36afb4d56e1d7de7cdc4c1c42832c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
