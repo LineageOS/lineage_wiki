@@ -2,12 +2,13 @@
 title: Device submission expectations
 permalink: submission_expectations.html
 ---
-These are the standing expectations for every device submitted to <devrel@lineageos.org>. They add
+These are the standing expectations for every device submitted to [devrel-ext](https://github.com/LineageOS/devrel-ext). They add
 to the [Device Support Requirements](https://github.com/LineageOS/charter/blob/main/device-support-requirements.md),
 which every submission must also meet. Read both in full before you submit.
 
-If Developer Relations sent you here, their email lists the specific items your submission failed,
-by section number. Fix all of them before you reply.
+If Developer Relations sent you here, you failed to meet some of the specific requirements below
+
+Fix all of them before you update the ticket or re-apply.
 
 {% include alerts/important.html content="We do not perform an in-depth review for any submission that fails to meet these requirements." %}
 
@@ -22,7 +23,7 @@ Prospective maintainers must attest to having completed a full pass on their dev
 ### 1. Communication
 
 1. Write your own replies. Do not answer us with an LLM. We receive many fully LLM-generated
-   submissions every day, and we ignore emails that are clearly LLM-written.
+   submissions every day, and we ignore submissions or responses to feedback that are clearly LLM-written.
 2. Do not paste our feedback into an LLM and send back whatever it produces. Understand what we
    asked for, then fix it.
 
@@ -34,7 +35,7 @@ Prospective maintainers must attest to having completed a full pass on their dev
    You must be capable of independently maintaining all submitted trees.
 3. If someone else created the majority of a tree you are submitting, they MUST be involved in the submission.
    For example, if one person wrote the kernel and another wrote the device and vendor trees, both people
-   should submit together and be listed as maintainers in the email.
+   should submit together and be listed as maintainers in the submission.
 5. Do not submit trees that are entirely LLM-generated. If you do not understand your tree, do not
    submit it. You must be able to explain and justify any line in it during review.
 6. Any LLM use must follow our [AI policy](https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md),
@@ -58,7 +59,7 @@ These apply to every repository you submit: device, common, vendor, and kernel t
    [Gerrit](https://review.lineageos.org) with a topic named after your device, so they can be
    tracked together. For example:
    `git push gerrit HEAD:refs/for/<branch>%topic=<codename>`.
-   List the Gerrit topic in your submission email.
+   List the Gerrit topic in your submission.
 3. The fastest route to acceptance: start from an existing quality tree in the LineageOS
    organization for a similar platform. Rebrand it, then add and tailor your device's needs in
    small, modular commits.
@@ -200,6 +201,6 @@ These apply to every repository you submit: device, common, vendor, and kernel t
 
 ## Resubmitting
 
-Once you have fixed everything, reply-all to the original email thread in your own words, so
+Once you have fixed everything, reply-all to the original submission ticket in your own words, so
 everyone on the thread stays copied. Include links
 to the updated repositories and a short summary of what you changed. Do not start a new thread.

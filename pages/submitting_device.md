@@ -26,13 +26,18 @@ You need to be willing to continue maintaining the device by fixing bugs, applyi
 
 ## Submitting your device
 
-Send an email to <devrel@lineageos.org>. The email should contain:
+File a ticket on the [devrel-ext](https://github.com/LineageOS/devrel-ext) repository, you can use the prebuilt "Review submission and fork" template.
 
+This template includes information such as:
 * Links to your device, vendor, and kernel trees on GitHub.
+* Links to any changes on Gerrit your device submission depends on.
 * Email addresses of all maintainers.
-If a team worked on your device, all team members must be listed in the email.
+* GitHub usersnames of all maintainers
+* Discord usernames - you must be in our public [Discord server](https://discord.gg/gD6DMtf) first
 
-Please be patient once you've sent your email. It takes time to review your source code and vendor blobs.
+If a team worked on your device, all team members must be listed in the ticket.
+
+Please be patient once you've filed your ticket. It takes time to review your source code and vendor blobs.
 If changes are deemed necessary, you'll receive notice and suggestions for improvement. It will be up
 to you to implement the changes before resubmitting your work for approval. Keep in mind that not all
 device port requests are accepted. Developer relations will do their best to inform you of the rationale for their decision, though.
