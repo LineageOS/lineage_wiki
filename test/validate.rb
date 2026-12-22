@@ -182,6 +182,11 @@ if Parallel.map(Dir.entries(device_dir).sort) do |filename|
       ret = false
     end
 
+    if !device_json["maintainers"].empty? and device_json["custom_recovery_link"]
+      puts to_relative_path(device_path) + ': custom_recovery_link cannot be used for a supported device'
+      ret = false
+    end
+
     if !device_json["maintainers"].empty? and device_json["uses_twrp"]
       puts to_relative_path(device_path) + ': uses_twrp cannot be used for a supported device'
       ret = false
