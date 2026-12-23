@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d3a7d707_944177b5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39145
+      },
+      "writtenOn": "2026-12-23T18:21:46Z",
+      "side": 1,
+      "message": "Thanks again to @luk from IRC for the tip about making a \"note\".\n\nHoping it renders correctly :3 copied from above.",
+      "revId": "3830d70d9195a9b88e4a474686361ab8e2cdca89",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
