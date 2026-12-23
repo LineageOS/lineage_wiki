@@ -56,7 +56,14 @@ fi
 
 ## Setting up `adb`
 
-To use `adb` with your device, you'll need to enable developer options and USB debugging:
+To use `adb` with your device, you'll need to do not restrict USB, enable developer options and USB debugging.
+
+First, if you are already using LineageOS:
+
+1. Open Settings and search "Restrict USB" (Settings > Security > More Security > Trust > Restrict USB)
+2. Check "Allow USB connections when unlocked" (especially un-selecting "Deny USB connections")
+
+Then:
 
 1. Open Settings, and select "About".
 2. Tap on "Build number" seven times.
