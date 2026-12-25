@@ -1,0 +1,41 @@
+architecture: arm64
+battery: {capacity: 5500, removable: false, tech: 'Li-Po'}
+before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '16'}
+before_recovery_install: {instructions: 'boot_stack', partitions: [boot]}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.4'}
+cameras:
+  - {flash: 'LED', info: '64 MP (main)'}
+  - {flash: None, info: '8 MP (ultrawide)'}
+  - {flash: None, info: '2 MP (macro)'}
+  - {flash: None, info: '16 MP (front)'}
+codename: duchamp
+cpu: Cortex-A715 & Cortex-A510
+cpu_cores: '8'
+cpu_freq: 1 x 3.35 GHz + 3 x 3.2 GHz + 4 x 2.2 GHz
+current_branch: 24.0
+dimensions: {depth: 8.05, height: 160.45, width: 74.34}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+gpu: ARM Mali-G615 MC6
+image: duchamp.png
+install_method: fastboot_xiaomi_hyperos
+is_ab_device: true
+kernel: {repo: android_kernel_xiaomi_duchamp_manifest, version: '6.1'}
+maintainers: [rio004]
+models: [2311DRK48C]
+name: Redmi K70E
+network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
+peripherals: [A-GPS, Accelerometer, Compass, Dual SIM, Fingerprint reader, BeiDou, Galileo, GLONASS, GPS, NavIC, QZSS, Gyroscope, IR blaster, Light sensor, NFC, Proximity sensor, Stereo speakers, USB OTG]
+ram: 8/12/16 GB LPDDR5X
+recovery_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Power</kbd>.
+recovery_partition_name: vendor_boot
+release: 2023-11
+screen: {refresh_rate: 120, resolution: '1220x2712', size: 6.67, technology: 'AMOLED'}
+soc: MediaTek Dimensity 8300 Ultra
+storage: 256/512 GB/1 TB
+tree: android_device_xiaomi_duchamp
+type: phone
+variant: 2
+vendor: Xiaomi
+vendor_short: xiaomi
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac/ax
