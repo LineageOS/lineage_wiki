@@ -1,0 +1,42 @@
+architecture: arm64
+battery: {capacity: 4000, removable: false, tech: 'Li-Po'}
+before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '11'}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.0'}
+burn_boot: With the device unplugged, plug in the device while holding the <kbd>Pairing Button</kbd> until you see a logo on screen.
+cameras:
+  - {flash: 'LED', info: '16 MP (main)'}
+  - {flash: None, info: '8 MP (ultrawide)'}
+  - {flash: None, info: '2 MP (macro)'}
+  - {flash: None, info: '8 MP (front)'}
+codename: rav
+cpu: Kryo 260
+cpu_cores: '8'
+cpu_freq: 4 x 2.0 GHz + 4 x 1.8 GHz
+current_branch: 24.0
+dimensions: {depth: 9, height: 161.3, width: 75.8}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+gpu: Qualcomm Adreno 610
+image: rav.png
+install_method: fastboot_motorola
+is_ab_device: true
+kernel: {repo: android_kernel_motorola_sm6125, version: '4.14'}
+maintainers: [Tuan Anh]
+models: [XT2045-1, XT2045-2, XT2045-3, XT2045-5, XT2045-6]
+name: moto g8
+network: [2G GSM, 2G CDMA, 3G UMTS, 3G CDMA2000, 4G LTE]
+peripherals: [3.5mm jack, A-GPS, Accelerometer, Compass, Fingerprint reader, Galileo, GLONASS, GPS, Gyroscope, Light sensor, Proximity sensor, Stereo speakers, USB OTG]
+ram: 4 GB LPDDR4X
+recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>, then select "Recovery mode" using Volume keys.
+recovery_partition_name: recovery
+recovery_reboot: fastboot_menu
+release: 2020-03-05
+screen: {refresh_rate: 60, resolution: '1560x720', size: 6.4, technology: 'IPS LCD'}
+sdcard: {size_max: '512 GB'}
+soc: Qualcomm SM6125 Snapdragon 665
+storage: 64 GB eMMC 5.1
+tree: android_device_motorola_rav
+type: phone
+vendor: Motorola
+vendor_short: motorola
+versions: [24.0]
+wifi: 802.11 b/g/n
