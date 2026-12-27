@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcb67bdd_373b631d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-27T20:37:06Z",
+      "side": 1,
+      "message": "re-add me one hw/xiaomi deps are in and Hudson is ready.",
+      "revId": "d3b3f7e0049666c17f1ce1d1adaf51a582c4f233",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
