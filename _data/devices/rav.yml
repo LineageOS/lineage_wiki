@@ -2,7 +2,6 @@ architecture: arm64
 battery: {capacity: 4000, removable: false, tech: 'Li-Po'}
 before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '11'}
 bluetooth: {profiles: [A2DP + aptX HD], spec: '5.0'}
-burn_boot: With the device unplugged, plug in the device while holding the <kbd>Pairing Button</kbd> until you see a logo on screen.
 cameras:
   - {flash: 'LED', info: '16 MP (main)'}
   - {flash: None, info: '8 MP (ultrawide)'}
@@ -24,7 +23,7 @@ maintainers: [Tuan Anh]
 models: [XT2045-1, XT2045-2, XT2045-3, XT2045-5, XT2045-6]
 name: moto g8
 network: [2G GSM, 2G CDMA, 3G UMTS, 3G CDMA2000, 4G LTE]
-peripherals: [3.5mm jack, A-GPS, Accelerometer, Compass, Fingerprint reader, Galileo, GLONASS, GPS, Gyroscope, Light sensor, Proximity sensor, Stereo speakers, USB OTG]
+peripherals: [3.5mm jack, A-GPS, Accelerometer, Compass, Fingerprint reader, Galileo, GLONASS, GPS, Gyroscope, Light sensor, Proximity sensor, USB OTG]
 ram: 4 GB LPDDR4X
 recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>, then select "Recovery mode" using Volume keys.
 recovery_partition_name: recovery
