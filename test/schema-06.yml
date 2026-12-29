@@ -204,6 +204,7 @@ definitions:
       - Qualcomm Adreno 825
       - Qualcomm Adreno 830
       - Qualcomm Adreno 840
+      - Qualcomm Adreno A22
   iso8601_reduced_precision_date:
     description: Date in ISO8601 reduced precision format
     examples:
@@ -401,6 +402,7 @@ definitions:
       - Qualcomm SDM712 Snapdragon 712
       - Qualcomm SDM835 Snapdragon 835
       - Qualcomm SDM845 Snapdragon 845
+      - Qualcomm SG6275P Snapdragon G2 Gen 2
       - Qualcomm SM4250 Snapdragon 460
       - Qualcomm SM4350 Snapdragon 480
       - Qualcomm SM4350-AC Snapdragon 480+
@@ -1043,6 +1045,7 @@ properties:
     enum:
       - 10.or
       - Amazon
+      - Anbernic
       - ARK
       - Askey
       - ASUS
@@ -1099,6 +1102,7 @@ properties:
     enum:
       - 10or
       - amazon
+      - anbernic
       - amlogic
       - ark
       - askey
