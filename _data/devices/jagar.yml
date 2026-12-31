@@ -16,7 +16,7 @@ image: jagar.png
 install_method: fastboot_nexus
 is_ab_device: true
 kernel: {repo: android_kernel_daylight_mt6789, version: '5.10'}
-maintainers: [electimon, Eamo5, npjohnson, basamaryan]
+maintainers: [electimon, Eamo5, npjohnson, basamaryan, StudioKeys]
 name: 'DC-1'
 network: None
 peripherals: [Accelerometer, Compass, Gyroscope, Proximity sensor]
