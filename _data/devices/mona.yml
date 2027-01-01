@@ -1,0 +1,41 @@
+architecture: arm64
+battery: {capacity: 5000, removable: false, tech: 'Li-Po'}
+before_install: {instructions: 'needs_specific_android_fw', ships_fw: true, version: '15/16'}
+before_recovery_install: {instructions: 'boot_stack', partitions: [boot, dtbo, init_boot, vbmeta, vendor_boot]}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.4'}
+cameras:
+  - {flash: 'LED', info: '50 MP (wide)'}
+  - {flash: 'LED', info: '13 MP (ultrawide)'}
+  - {flash: None, info: '32 MP'}
+codename: mona
+cpu: Cortex-A78 & Cortex-A55
+cpu_cores: '8'
+cpu_freq: 4 x 2.4 GHz + 4 x 1.8 GHz
+current_branch: 24.0
+dimensions: {depth: 8.29, height: 162.15, width: 74.78}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+gpu: Qualcomm Adreno 710
+image: mona.png
+install_method: fastboot_motorola
+is_ab_device: true
+kernel: {repo: android_kernel_motorola_sm6475, version: '6.6'}
+maintainers: [elginsk8r]
+models: [XT2517-1, XT2517-2, XT2517-3]
+name: moto g stylus (2025)
+network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
+peripherals: [3.5mm jack, A-GPS, Accelerometer, Barometer, Compass, Dual SIM, eSIM, Fingerprint reader, Galileo, GLONASS, GPS, Gyroscope, Light sensor, NFC, Pedometer, Proximity sensor, Qi wireless charging, Stereo speakers, USB OTG]
+ram: 8 GB LPDDR4X
+recovery_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>, then select "Recovery mode" using Volume keys.
+recovery_partition_name: recovery
+recovery_reboot: fastboot_menu
+release: 2025-04-17
+screen: {refresh_rate: 120, resolution: '1220x2712', size: 6.7, technology: 'P-OLED'}
+sdcard: {size_max: '1 TB'}
+soc: Qualcomm SM6475-AB Snapdragon 6 Gen 3
+storage: 128/256 GB UFS 2.2
+tree: android_device_motorola_mona
+type: phone
+vendor: Motorola
+vendor_short: motorola
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac/ax
