@@ -22,6 +22,30 @@
       },
       "revId": "cbaf48178d01add15613da47354b5af4ac6e4808",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cfc0c68_b6d4703e",
+        "filename": "_data/devices/B2N.yml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2027-01-02T17:40:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b807f00_e9747669",
+      "range": {
+        "startLine": 22,
+        "startChar": 56,
+        "endLine": 22,
+        "endChar": 57
+      },
+      "revId": "cbaf48178d01add15613da47354b5af4ac6e4808",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
