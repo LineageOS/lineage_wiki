@@ -10,9 +10,10 @@ codename: B2N
 cpu: Kryo 260
 cpu_cores: '8'
 cpu_freq: 4 x 2.2 GHz + 4 x 1.8 GHz
-current_branch: 22.2
+current_branch: 24.0
 dimensions: {depth: 8, height: 158.4, width: 75.6}
 download_boot: With the device powered off and plugged into USB port, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+format_on_upgrade: 24.0
 gpu: Qualcomm Adreno 512
 image: B2N.png
 install_method: fastboot_nokia
@@ -36,5 +37,5 @@ tree: android_device_nokia_B2N
 type: phone
 vendor: Nokia
 vendor_short: nokia
-versions: [22.2]
+versions: [22.2, 24.0]
 wifi: 802.11 a/b/g/n/ac
