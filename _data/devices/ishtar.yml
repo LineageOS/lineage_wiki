@@ -1,0 +1,44 @@
+architecture: arm64
+battery: {capacity: 5000, removable: false, tech: 'Li-Po'}
+before_install: {instructions: 'needs_specific_android_fw', lineage_version: 24.0, ships_fw: true}
+before_install_device_variants:
+  - {device: 'Xiaomi 13 Ultra', download_link: 'https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.308.0.WMACNXM/ishtar-ota_full-OS3.0.308.0.WMACNXM-user-16.0-e3d01be14a.zip', firmware: 'OS3.0.308.0.WMACNXM'}
+before_recovery_install: {instructions: 'boot_stack', partitions: [boot, dtbo, init_boot, vbmeta, vendor_boot]}
+bluetooth: {profiles: [A2DP + aptX HD], spec: '5.3'}
+cameras:
+  - {flash: 'Dual LED', info: '50 MP (wide)'}
+  - {flash: 'Dual LED', info: '50 MP (ultrawide)'}
+  - {flash: 'Dual LED', info: '50 MP (telephoto)'}
+  - {flash: 'Dual LED', info: '50 MP (periscope telephoto)'}
+  - {flash: None, info: '32 MP (front)'}
+codename: ishtar
+cpu: Kryo
+cpu_cores: '8'
+cpu_freq: 1 x 3.2 GHz + 4 x 2.8 GHz + 3 x 2.0 GHz
+current_branch: 24.0
+dimensions: {depth: 9.06, height: 163.18, width: 74.64}
+download_boot: With the device powered off, hold <kbd>Volume Down</kbd> + <kbd>Power</kbd>.
+firmware_update: firmware_update_xiaomi_sm8550_vab
+gpu: Qualcomm Adreno 740
+image: ishtar.png
+install_method: fastboot_xiaomi_hyperos
+is_ab_device: true
+kernel: {repo: android_kernel_xiaomi_sm8550, version: '5.15'}
+maintainers: [hiper25, WilliamSado]
+models: [2304FPN6DG, 2304FPN6DC]
+name: "13 Ultra"
+network: [2G GSM, 3G UMTS, 4G LTE, 5G NR]
+peripherals: [A-GPS, Accelerometer, Barometer, Compass, DP over USB-C, Dual SIM, Dual-frequency GNSS, Fingerprint reader, BeiDou, Galileo, GLONASS, GPS, NavIC, QZSS, Gyroscope, IR blaster, Light sensor, NFC, Proximity sensor, Qi wireless charging, Qi reverse wireless charging, Stereo speakers, USB OTG]
+ram: 12/16 GB LPDDR5X
+recovery_boot: With the device powered off, hold <kbd>Volume Up</kbd> + <kbd>Power</kbd>.
+recovery_partition_name: recovery
+release: 2023-04-21
+screen: {refresh_rate: 120, resolution: '3200x1440', size: 6.73, technology: 'LTPO AMOLED'}
+soc: Qualcomm SM8550 Snapdragon 8 Gen2
+storage: 256/512/1024 GB UFS4.0
+tree: android_device_xiaomi_ishtar
+type: phone
+vendor: Xiaomi
+vendor_short: xiaomi
+versions: [24.0]
+wifi: 802.11 a/b/g/n/ac/ax/be
